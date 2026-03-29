@@ -26,11 +26,11 @@
         // ==========================================
         // EDIT THESE TWO LINES FOR EACH NEW QUIZ
         // ==========================================
-        const SCRIPT_URL = "PASTE_YOUR_GOOGLE_SCRIPT_URL_HERE"; 
-        const QUIZ_TITLE = "Template Quiz Engine Mk 8"; 
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwTeBzvzPlKZb9fbIPAw2IF1LhNAbe1rNARahWXpgpLKGMB96bQZsQjHkBwfHtCsGgEeA/exec"; 
+        const QUIZ_TITLE = "Ana Homework 1"; 
         
         // INSERT STUDENT NAMES HERE
-        const ALLOWED_STUDENTS = ["13", "Yoshua", "Jevan", "Student"];
+        const ALLOWED_STUDENTS = ["13", "Yoshua", "Jevan", "Student", "Ana", "Anna"];
 
         const shuffle = (array) => {
             const newArr = [...array];
@@ -187,7 +187,7 @@
                             <div className="bg-white p-8 rounded-[2.5rem] shadow-2xl max-w-sm w-full text-center fade-in">
                                 <h3 className="text-xl font-black text-slate-800 mb-6 uppercase tracking-tight">Finish Quiz?</h3>
                                 <div className="flex flex-col gap-3">
-                                    <button onClick={() => setShowConfirm(false)} className="w-full py-4 bg-slate-100 text-slate-500 font-bold rounded-xl uppercase text-xs tracking-widest">Review Answers</button>
+                                    <button onClick={() => setShowConfirm(false)} className="w-full py-4 bg-slate-100 text-slate-500 font-bold rounded-xl uppercase text-xs tracking-widest">Review & Go Back</button>
                                     <button onClick={handleFinalSubmit} className="w-full py-4 bg-blue-600 text-white font-black rounded-xl shadow-lg uppercase text-xs tracking-widest">Confirm & Submit</button>
                                 </div>
                             </div>
